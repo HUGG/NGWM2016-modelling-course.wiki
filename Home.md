@@ -1,8 +1,8 @@
 **Welcome to the NGWM2016-modelling-course wiki!**
 
-Below you will find a list of useful links to software and other web resources related to the course.
+Below you will find a list of useful links to [software](#software) and other [web resources](#resources) related to the course.
 
-## Software download links
+## Software download links<a name="software"></a>
 ### Windows
 1. [**ParaView** visualization software v4.4.0](http://www.paraview.org/paraview-downloads/download.php?submit=Download&version=v4.4&type=binary&os=win64&downloadFile=ParaView-4.4.0-Qt4-Windows-64bit.exe )
 2. [**VisIt** visualization software v2.10](http://portal.nersc.gov/project/visit/releases/2.10.0/visit2.10.0_x64.exe )
@@ -26,3 +26,6 @@ In case you do not already have some Python distribution installed, we recommend
 4. Almost all Linux distributions include a simple graphical text editor such as [**gedit**](https://wiki.gnome.org/Apps/Gedit ) or [**Kate**](https://www.kde.org/applications/utilities/kate/ ), or console editors such as [**GNU nano**](http://www.nano-editor.org/ ), [**GNU emacs**](https://www.gnu.org/software/emacs/ ) or [**vi**](http://www.vim.org/ ).
 
 Python should be installed by default for most Linux distributions, including the NumPy and matplotlib libraries. If your Linux machine does not have these libraries, you might try installing the [Anaconda Python distribution with Python 3.5](https://www.continuum.io/downloads#_unix ).
+
+## Geodynamic modelling web resources (in no particular order)<a name="resources"></a>
+* [Computational Infrastructure for Geodynamics (CIG)](https://geodynamics.org/ )
