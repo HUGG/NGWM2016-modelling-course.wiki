@@ -29,3 +29,4 @@ Python should be installed by default for most Linux distributions, including th
 
 ## <a name="resources"></a>Geodynamic modelling web resources
 * [Computational Infrastructure for Geodynamics (CIG)](https://geodynamics.org/ )
+* [Gale manual](https://geodynamics.org/cig/software/gale/gale-manual.pdf)
